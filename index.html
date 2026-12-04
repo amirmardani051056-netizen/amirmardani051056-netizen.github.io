@@ -36,875 +36,806 @@
 </script>
 
 <style>
-
 :root {
-  --bg: #fff;
-  --surface: #fff;
-  --soft: #f7f7f7;
-  --black: #111;
-  --dark: #242424;
-  --gray: #707070;
-  --border: #e8e8e8;
-  --shadow: 0 10px 35px rgba(0,0,0,.055);
-  --radius: 17px;
+  --bg:#fff;
+  --surface:#fff;
+  --soft:#f7f7f7;
+  --black:#111;
+  --dark:#242424;
+  --gray:#707070;
+  --border:#e8e8e8;
+  --shadow:0 10px 35px rgba(0,0,0,.055);
+  --radius:17px;
+  --accent:#0f766e;
+  --accent-dark:#115e59;
+  --accent-soft:#e8f4f2;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
 }
 
 body {
-  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
-  background: var(--bg);
-  color: var(--black);
-  line-height: 2;
-  overflow-x: hidden;
+  font-family:'Vazirmatn',Tahoma,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--black);
+  line-height:2;
+  overflow-x:hidden;
 }
 
 a {
-  color: inherit;
-  text-decoration: none;
+  color:inherit;
+  text-decoration:none;
 }
 
 img {
-  max-width: 100%;
+  max-width:100%;
 }
 
 .container {
-  width: min(1120px, 90%);
-  margin: auto;
+  width:min(1120px,90%);
+  margin:auto;
 }
 
 /* HEADER */
 
 header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(255,255,255,.95);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
 }
 
 nav {
-  min-height: 78px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
 }
 
 .logo {
-  font-size: 27px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  white-space: nowrap;
+  font-size:27px;
+  font-weight:800;
+  letter-spacing:1px;
+  white-space:nowrap;
 }
 
 .logo span {
-  color: #777;
+  color:#777;
 }
 
 .nav-right {
-  display: flex;
-  align-items: center;
-  gap: 23px;
+  display:flex;
+  align-items:center;
+  gap:23px;
 }
 
 nav ul {
-  display: flex;
-  align-items: center;
-  list-style: none;
-  gap: 20px;
-  flex-wrap: wrap;
+  display:flex;
+  align-items:center;
+  list-style:none;
+  gap:20px;
+  flex-wrap:wrap;
 }
 
 nav ul a {
-  color: #555;
-  font-size: 13px;
-  font-weight: 600;
-  transition: .25s;
+  color:#555;
+  font-size:13px;
+  font-weight:600;
+  transition:.25s;
 }
 
 nav ul a:hover {
-  color: #000;
+  color:#000;
 }
 
 /* LANGUAGE SWITCH */
 
 .language-switch {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  padding: 4px;
-  border: 1px solid #ddd;
-  border-radius: 30px;
-  background: #fafafa;
-  flex-shrink: 0;
+  display:flex;
+  align-items:center;
+  gap:4px;
+  padding:4px;
+  border:1px solid #ddd;
+  border-radius:30px;
+  background:#fafafa;
+  flex-shrink:0;
 }
 
 .language-switch button {
-  border: none;
-  background: transparent;
-  color: #777;
-  padding: 6px 11px;
-  border-radius: 22px;
-  cursor: pointer;
-  font-family: inherit;
-  font-size: 11px;
-  font-weight: 700;
-  transition: .25s;
+  border:none;
+  background:transparent;
+  color:#777;
+  padding:6px 11px;
+  border-radius:22px;
+  cursor:pointer;
+  font-family:inherit;
+  font-size:11px;
+  font-weight:700;
+  transition:.25s;
 }
 
 .language-switch button.active {
-  background: #111;
-  color: #fff;
+  background:#111;
+  color:#fff;
 }
 
-/* PROFESSIONAL PROFILE HERO */
+/* HERO */
 
 .hero {
-  min-height: unset;
-  display: block;
-  padding: 55px 0;
-  background: linear-gradient(135deg, #ffffff 0%, #f5f7fa 100%);
-  border-bottom: 1px solid var(--border);
+  min-height:unset;
+  display:block;
+  padding:55px 0;
+  background:linear-gradient(135deg,#fff 0%,#f5f7fa 100%);
+  border-bottom:1px solid var(--border);
 }
 
 .hero-layout {
-  display: grid;
-  grid-template-columns: 1fr 0.9fr;
-  align-items: center;
-  gap: 45px;
-  direction: ltr;
+  display:grid;
+  grid-template-columns:1fr .9fr;
+  align-items:center;
+  gap:45px;
+  direction:ltr;
 }
 
 .hero-content {
-  padding: 45px 0;
-  text-align: right;
-  direction: rtl;
+  padding:45px 0;
+  text-align:right;
+  direction:rtl;
 }
 
 html[dir="ltr"] .hero-content {
-  text-align: left;
-  direction: ltr;
+  text-align:left;
+  direction:ltr;
 }
 
 .eyebrow {
-  display: inline-block;
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: #555;
-  border: 1px solid #ddd;
-  padding: 6px 17px;
-  border-radius: 30px;
+  display:inline-block;
+  font-size:12px;
+  letter-spacing:2px;
+  color:#555;
+  border:1px solid #ddd;
+  padding:6px 17px;
+  border-radius:30px;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 5vw, 62px);
-  font-weight: 800;
-  line-height: 1.5;
-  margin: 25px 0 15px;
+  font-size:clamp(44px,5.4vw,68px);
+  font-weight:800;
+  line-height:1.5;
+  letter-spacing:-1.2px;
+  margin:25px 0 15px;
 }
 
 .hero h1 span {
-  color: #777;
+  color:var(--accent);
 }
 
 .hero-description {
-  max-width: 550px;
-  margin: 0;
-  font-size: 15px;
-  color: #666;
-  line-height: 2.4;
+  max-width:550px;
+  margin:0;
+  font-size:15px;
+  color:#666;
+  line-height:2.4;
 }
 
 .hero-buttons {
-  display: flex;
-  justify-content: flex-start;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 30px;
+  display:flex;
+  justify-content:flex-start;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:30px;
 }
 
-/* PROFILE IMAGE */
-
 .hero-photo {
-  width: 100%;
-  height: 460px;
-  overflow: hidden;
-  border-radius: 22px;
-  background: #e9edf2;
-  box-shadow: 0 15px 45px rgba(0,0,0,.12);
+  width:100%;
+  height:460px;
+  overflow:hidden;
+  border-radius:22px;
+  background:#e9edf2;
+  box-shadow:0 15px 45px rgba(0,0,0,.12);
 }
 
 .hero-photo img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  object-position: 73% center;
-  transition: transform .5s ease;
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:73% center;
+  transition:transform .5s ease;
 }
 
 .hero-photo:hover img {
-  transform: scale(1.025);
+  transform:scale(1.025);
 }
 
 /* BUTTONS */
 
 .btn {
-  display: inline-block;
-  padding: 11px 27px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 700;
-  transition: .3s;
+  display:inline-block;
+  padding:11px 27px;
+  border-radius:8px;
+  font-size:13px;
+  font-weight:700;
+  transition:.3s;
 }
 
 .btn-primary {
-  background: #111;
-  color: white;
+  background:var(--accent-dark);
+  color:white;
 }
 
 .btn-primary:hover {
-  background: #444;
-  transform: translateY(-3px);
+  background:var(--accent);
+  transform:translateY(-3px);
 }
 
 .btn-outline {
-  border: 1px solid #222;
-  color: #111;
+  border:1px solid var(--accent);
+  color:var(--accent-dark);
 }
 
 .btn-outline:hover {
-  background: #eee;
-  transform: translateY(-3px);
+  background:var(--accent-soft);
+  transform:translateY(-3px);
 }
 
 /* GENERAL SECTIONS */
 
 section {
-  padding: 90px 0;
+  padding:90px 0;
 }
 
 .section-heading {
-  text-align: center;
-  margin-bottom: 48px;
+  text-align:center;
+  margin-bottom:48px;
 }
 
 .section-heading h2 {
-  font-size: 29px;
-  font-weight: 800;
-  margin-bottom: 8px;
+  color:var(--accent-dark);
+  font-size:clamp(31px,3.2vw,38px);
+  font-weight:800;
+  line-height:1.55;
+  margin-bottom:8px;
 }
 
 .section-heading p {
-  color: var(--gray);
-  font-size: 13px;
+  color:var(--gray);
+  font-size:13px;
 }
 
 .section-line {
-  width: 42px;
-  height: 3px;
-  background: #222;
-  border-radius: 5px;
-  margin: 17px auto 0;
+  width:58px;
+  height:4px;
+  background:var(--accent);
+  border-radius:5px;
+  margin:17px auto 0;
 }
 
 /* ABOUT */
 
 .about-box {
-  max-width: 900px;
-  margin: auto;
-  padding: 38px;
-  background: var(--soft);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  max-width:900px;
+  margin:auto;
+  padding:38px;
+  background:var(--soft);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
 }
 
 .about-box p {
-  color: #555;
-  font-size: 14px;
-  line-height: 2.5;
+  color:#555;
+  font-size:14px;
+  line-height:2.5;
 }
 
-.about-box p + p {
-  margin-top: 15px;
+.about-box p+p {
+  margin-top:15px;
 }
 
 /* TIMELINE */
 
 .timeline-section {
-  background: var(--soft);
+  background:var(--soft);
 }
 
 .timeline {
-  position: relative;
-  max-width: 900px;
-  margin: 55px auto 0;
+  position:relative;
+  max-width:900px;
+  margin:55px auto 0;
 }
 
 .timeline::before {
-  content: "";
-  position: absolute;
-  right: 19px;
-  top: 15px;
-  bottom: 15px;
-  width: 2px;
-  background: #d5d5d5;
+  content:"";
+  position:absolute;
+  right:19px;
+  top:15px;
+  bottom:15px;
+  width:2px;
+  background:#d5d5d5;
 }
 
 .timeline-item {
-  position: relative;
-  padding-right: 65px;
-  margin-bottom: 55px;
+  position:relative;
+  padding-right:65px;
+  margin-bottom:55px;
 }
 
 .timeline-item:last-child {
-  margin-bottom: 0;
+  margin-bottom:0;
 }
 
 .timeline-dot {
-  position: absolute;
-  right: 9px;
-  top: 20px;
-  width: 22px;
-  height: 22px;
-  border: 5px solid var(--soft);
-  background: #111;
-  border-radius: 50%;
-  box-shadow: 0 0 0 2px #222;
-  z-index: 2;
+  position:absolute;
+  right:9px;
+  top:20px;
+  width:22px;
+  height:22px;
+  border:5px solid var(--soft);
+  background:#111;
+  border-radius:50%;
+  box-shadow:0 0 0 2px #222;
+  z-index:2;
 }
 
 .timeline-card {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  transition: .35s;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:.35s;
 }
 
 .timeline-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 40px rgba(0,0,0,.09);
+  transform:translateY(-5px);
+  box-shadow:0 15px 40px rgba(0,0,0,.09);
 }
 
 .timeline-image {
-  display: block;
-  width: 100%;
-  height: 240px;
-  object-fit: contain;
-  object-position: center;
-  background: #f5f5f5;
-  padding: 8px;
+  display:block;
+  width:100%;
+  height:240px;
+  object-fit:contain;
+  object-position:center;
+  background:#f5f5f5;
+  padding:8px;
 }
 
 .image-fallback {
-  display: none;
-  width: 100%;
-  height: 240px;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 10px;
-  background: linear-gradient(135deg,#f0f0f0,#fafafa);
-  color: #555;
+  display:none;
+  width:100%;
+  height:240px;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:10px;
+  background:linear-gradient(135deg,#f0f0f0,#fafafa);
+  color:#555;
 }
 
 .image-fallback strong {
-  font-size: 18px;
+  font-size:18px;
 }
 
 .image-fallback small {
-  font-size: 12px;
-  color: #888;
+  font-size:12px;
+  color:#888;
 }
 
 .fallback-icon {
-  font-size: 48px;
-  color: #999;
+  font-size:48px;
+  color:#999;
 }
 
 .timeline-content {
-  padding: 28px;
+  padding:28px;
 }
 
 .timeline-date {
-  display: inline-block;
-  color: #888;
-  font-size: 12px;
-  margin-bottom: 8px;
+  display:inline-block;
+  color:#888;
+  font-size:12px;
+  margin-bottom:8px;
 }
 
 .timeline-content h3 {
-  font-size: 21px;  margin-bottom: 10px;
+  font-size:21px;
+  line-height:1.8;
+  margin-bottom:10px;
 }
 
 .timeline-content p {
-  color: #666;
-  font-size: 14px;
-  line-height: 2.3;
+  color:#666;
+  font-size:14px;
+  line-height:2.3;
 }
 
 .timeline-tag {
-  display: inline-block;
-  margin: 14px 5px 0 0;
-  padding: 5px 13px;
-  border: 1px solid #ddd;
-  border-radius: 30px;
-  color: #555;
-  font-size: 11px;
+  display:inline-block;
+  margin:14px 5px 0 0;
+  padding:5px 13px;
+  border:1px solid #ddd;
+  border-radius:30px;
+  color:#555;
+  font-size:11px;
 }
 
 /* CARDS */
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 23px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:23px;
 }
 
 .card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 28px;
-  box-shadow: 0 5px 22px rgba(0,0,0,.035);
-  transition: .3s;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:0 5px 22px rgba(0,0,0,.035);
+  transition:.3s;
 }
 
 .card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow);
-  border-color: #aaa;
-}
-
-.card-number {
-  color: #999;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+  border-color:rgba(15,118,110,.35);
 }
 
 .card h3 {
-  font-size: 18px;
-  margin: 12px 0;
+  font-size:21px;
+  line-height:1.8;
+  margin:12px 0;
 }
 
 .card p {
-  color: #666;
-  font-size: 13px;
-  line-height: 2.3;
+  color:#666;
+  font-size:13px;
+  line-height:2.3;
 }
 
 .card-link {
-  display: inline-block;
-  color: #222;
-  font-size: 13px;
-  font-weight: 700;
-  margin-top: 15px;
+  display:inline-block;
+  color:var(--accent-dark);
+  font-size:13px;
+  font-weight:700;
+  margin-top:15px;
 }
 
 .card-link:hover {
-  text-decoration: underline;
+  text-decoration:underline;
 }
 
-/* PROFESSIONAL ACHIEVEMENT & PROJECT LABELS */
+/* ACHIEVEMENT AND PROJECT LABELS */
 
 .achievement-kicker,
 .project-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: #555;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1.8;
-  margin-bottom: 9px;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  color:var(--accent-dark);
+  font-size:13px;
+  font-weight:800;
+  line-height:1.9;
+  margin-bottom:10px;
 }
 
 .achievement-kicker::before,
 .project-kicker::before {
-  content: "";
-  display: inline-block;
-  width: 22px;
-  height: 2px;
-  border-radius: 4px;
-  background: #777;
-  flex-shrink: 0;
+  content:"";
+  display:inline-block;
+  width:28px;
+  height:3px;
+  border-radius:5px;
+  background:var(--accent);
+  flex-shrink:0;
 }
 
 .achievement-card h3,
 .project-card h3 {
-  margin-top: 5px;
-}
-
-.project-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.project-card .project-label {
-  margin-top: 13px;
-  margin-left: 5px;
-}
-
-.project-card .project-label[data-i18n="project1Status"] {
-  background: #f5f5f5;
-  border-color: #d8d8d8;
-  color: #333;
-  font-weight: 700;
-}
-
-html[dir="ltr"] .achievement-kicker,
-html[dir="ltr"] .project-kicker {
-  letter-spacing: .15px;
-}
-
-/* REFINED ACHIEVEMENT & PROJECT LABELS */
-
-.achievement-kicker,
-.project-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: #626262;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.9;
-  margin-bottom: 10px;
-}
-
-.achievement-kicker::before,
-.project-kicker::before {
-  content: "";
-  display: inline-block;
-  width: 23px;
-  height: 2px;
-  border-radius: 5px;
-  background: #777;
-  flex-shrink: 0;
-}
-
-.achievement-card h3,
-.project-card h3 {
-  margin-top: 4px;
-}
-
-.project-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.project-card .project-label {
-  margin: 12px 5px 0 0;
-}
-
-.project-card .project-status {
-  color: #333;
-  background: #f4f4f4;
-  border-color: #d7d7d7;
-  font-weight: 700;
-}
-
-html[dir="ltr"] .achievement-kicker,
-html[dir="ltr"] .project-kicker {
-  letter-spacing: .1px;
+  margin-top:4px;
 }
 
 /* ACHIEVEMENTS */
 
 .achievements-section {
-  background: var(--soft);
+  background:var(--soft);
 }
 
 .achievement-card {
-  position: relative;
+  position:relative;
 }
 
 .achievement-card::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 4px;
-  height: 100%;
-  background: #222;
-  border-radius: 0 15px 15px 0;
+  content:"";
+  position:absolute;
+  top:0;
+  right:0;
+  width:4px;
+  height:100%;
+  background:#222;
+  border-radius:0 15px 15px 0;
 }
 
-/* MODEL AIRCRAFT ACHIEVEMENT IMAGE */
+/* MODEL AIRCRAFT IMAGE */
 
 .model-aircraft-content {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-  align-items: center;
-  gap: 18px;
-  margin-top: 12px;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);
+  align-items:center;
+  gap:18px;
+  margin-top:12px;
 }
 
 .model-aircraft-image {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1.13 / 1;
-  max-height: 260px;
-  object-fit: contain;
-  background: #171717;
-  border: 1px solid #dedede;
-  border-radius: 12px;
-  padding: 4px;
+  display:block;
+  width:100%;
+  aspect-ratio:1.13 / 1;
+  max-height:260px;
+  object-fit:contain;
+  background:#f5f5f5;
+  border:1px solid #dedede;
+  border-radius:12px;
+  padding:4px;
 }
 
 .model-aircraft-copy h3 {
-  margin: 0 0 10px;
+  margin:0 0 10px;
 }
 
 .model-aircraft-copy p {
-  margin: 0;
+  margin:0;
 }
 
 .model-aircraft-caption {
-  display: block;
-  margin-top: 8px;
-  color: #888;
-  font-size: 10px;
-}
-
-html[dir="ltr"] .model-aircraft-content {
-  direction: ltr;
+  display:block;
+  margin-top:8px;
+  color:#888;
+  font-size:10px;
 }
 
 /* PROJECTS */
 
 .project-card {
-  min-height: 220px;
+  min-height:220px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.project-card .project-label {
+  margin:12px 5px 0 0;
 }
 
 .project-label {
-  display: inline-block;
-  font-size: 11px;
-  color: #777;
-  border: 1px solid #ddd;
-  border-radius: 30px;
-  padding: 4px 12px;
-  margin-top: 15px;
+  display:inline-block;
+  font-size:11px;
+  color:#777;
+  border:1px solid #ddd;
+  border-radius:30px;
+  padding:4px 12px;
+  margin-top:15px;
+}
+
+.project-card .project-status {
+  color:var(--accent-dark);
+  background:var(--accent-soft);
+  border-color:#c8e4df;
+  font-weight:700;
 }
 
 /* SKILLS */
 
 .skills-section {
-  background: #fff;
+  background:#fff;
 }
 
 .skills-list {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 13px;
-  max-width: 900px;
-  margin: auto;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:13px;
+  max-width:900px;
+  margin:auto;
 }
 
 .skill {
-  padding: 10px 20px;
-  border: 1px solid #ddd;
-  border-radius: 30px;
-  background: #fafafa;
-  color: #444;
-  font-size: 13px;
-  transition: .25s;
+  padding:10px 20px;
+  border:1px solid #ddd;
+  border-radius:30px;
+  background:#fafafa;
+  color:#444;
+  font-size:13px;
+  transition:.25s;
 }
 
 .skill:hover {
-  background: #111;
-  color: #fff;
-  border-color: #111;
-  transform: translateY(-3px);
+  background:#111;
+  color:#fff;
+  border-color:#111;
+  transform:translateY(-3px);
 }
 
 /* CONTACT */
 
 .contact-section {
-  background: var(--soft);
-  text-align: center;
+  background:var(--soft);
+  text-align:center;
 }
 
 .contact-box {
-  max-width: 750px;
-  margin: auto;
-  padding: 35px;
-  border: 1px solid var(--border);
-  background: white;
-  border-radius: var(--radius);
+  max-width:750px;
+  margin:auto;
+  padding:35px;
+  border:1px solid var(--border);
+  background:white;
+  border-radius:var(--radius);
 }
 
 .contact-box p {
-  color: #666;
-  font-size: 14px;
-  line-height: 2.4;
+  color:#666;
+  font-size:14px;
+  line-height:2.4;
 }
 
 .contact-details {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-top: 30px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:30px;
 }
 
 .contact-item {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  padding: 15px 20px;
-  background: #fafafa;
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  transition: .3s;
-  direction: rtl;
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding:15px 20px;
+  background:#fafafa;
+  border:1px solid #e5e5e5;
+  border-radius:12px;
+  transition:.3s;
+  direction:rtl;
 }
 
 .contact-item:hover {
-  background: #111;
-  color: white;
-  transform: translateY(-4px);
+  background:#111;
+  color:white;
+  transform:translateY(-4px);
 }
 
 .contact-icon {
-  font-size: 25px;
+  font-size:25px;
 }
 
 .contact-item span:last-child {
-  display: flex;
-  flex-direction: column;
-  text-align: right;
+  display:flex;
+  flex-direction:column;
+  text-align:right;
 }
 
 .contact-item small {
-  font-size: 11px;
-  color: #888;
+  font-size:11px;
+  color:#888;
 }
 
 .contact-item strong {
-  font-size: 13px;
-  font-weight: 700;
-  direction: ltr;
-  unicode-bidi: isolate;
+  font-size:13px;
+  font-weight:700;
+  direction:ltr;
+  unicode-bidi:isolate;
 }
 
 .contact-item:hover small {
-  color: #ccc;
+  color:#ccc;
 }
 
 /* FOOTER */
 
 footer {
-  background: #111;
-  color: #ddd;
-  text-align: center;
-  padding: 30px 0;
+  background:#111;
+  color:#ddd;
+  text-align:center;
+  padding:30px 0;
 }
 
 footer p {
-  font-size: 12px;
-  color: #aaa;
+  font-size:12px;
+  color:#aaa;
 }
 
 footer strong {
-  color: #fff;
+  color:#fff;
 }
 
 /* ANIMATIONS */
 
 .reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: opacity .7s ease, transform .7s ease;
+  opacity:0;
+  transform:translateY(25px);
+  transition:opacity .7s ease,transform .7s ease;
 }
 
 .reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
+  opacity:1;
+  transform:translateY(0);
 }
 
-@media(prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto;}
   .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
+    opacity:1;
+    transform:none;
+    transition:none;
   }
-
-  * {
-    transition-duration: .01ms !important;
-  }
+  * {transition-duration:.01ms!important;}
 }
 
 /* ENGLISH LAYOUT */
 
 html[dir="ltr"] body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family:Arial,Helvetica,sans-serif;
 }
 
 html[dir="ltr"] nav ul a {
-  font-size: 13px;
+  font-size:13px;
 }
 
 html[dir="ltr"] .timeline::before {
-  right: auto;
-  left: 19px;
+  right:auto;
+  left:19px;
 }
 
 html[dir="ltr"] .timeline-item {
-  padding-right: 0;
-  padding-left: 65px;
+  padding-right:0;
+  padding-left:65px;
 }
 
 html[dir="ltr"] .timeline-dot {
-  right: auto;
-  left: 9px;
+  right:auto;
+  left:9px;
 }
 
 html[dir="ltr"] .timeline-tag {
-  margin: 14px 5px 0 0;
+  margin:14px 5px 0 0;
 }
 
 html[dir="ltr"] .achievement-card::after {
-  right: auto;
-  left: 0;
-  border-radius: 15px 0 0 15px;
+  right:auto;
+  left:0;
+  border-radius:15px 0 0 15px;
 }
 
 html[dir="ltr"] .contact-item {
-  direction: ltr;
+  direction:ltr;
 }
 
 html[dir="ltr"] .contact-item span:last-child {
-  text-align: left;
+  text-align:left;
 }
 
 html[dir="ltr"] .contact-item strong {
-  text-align: left;
+  text-align:left;
 }
 
 html[dir="ltr"] .card-link {
-  direction: ltr;
+  direction:ltr;
+}
+
+html[dir="ltr"] .model-aircraft-content {
+  direction:ltr;
 }
 
 /* RESPONSIVE */
@@ -912,228 +843,137 @@ html[dir="ltr"] .card-link {
 @media(max-width:750px) {
 
   nav {
-    flex-direction: column;
-    padding: 13px 0;
-    gap: 10px;
+    flex-direction:column;
+    padding:13px 0;
+    gap:10px;
   }
 
   .nav-right {
-    flex-direction: column;
-    gap: 12px;
-    width: 100%;
+    flex-direction:column;
+    gap:12px;
+    width:100%;
   }
 
   nav ul {
-    justify-content: center;
-    gap: 10px 16px;
+    justify-content:center;
+    gap:10px 16px;
   }
 
   nav ul a {
-    font-size: 12px;
+    font-size:12px;
   }
 
   .hero {
-    min-height: unset;
-    padding: 30px 0;
+    min-height:unset;
+    padding:30px 0;
   }
 
-  .hero-layout {    grid-template-columns: 1fr;
-    gap: 10px;
+  .hero-layout {
+    grid-template-columns:1fr;
+    gap:10px;
   }
 
   .hero-photo {
-    grid-row: 1;
-    height: 350px;
-    max-width: 430px;
-    margin: auto;
+    grid-row:1;
+    height:350px;
+    max-width:430px;
+    margin:auto;
   }
 
   .hero-content {
-    grid-row: 2;
-    padding: 25px 0;
-    text-align: center;
+    grid-row:2;
+    padding:25px 0;
+    text-align:center;
   }
 
   .hero-description {
-    font-size: 13px;
-    margin: auto;
+    font-size:13px;
+    margin:auto;
   }
 
   .hero-buttons {
-    justify-content: center;
+    justify-content:center;
   }
 
   section {
-    padding: 65px 0;
+    padding:65px 0;
   }
 
   .section-heading h2 {
-    font-size: 24px;
+    font-size:28px;
   }
 
   .grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .timeline-item {
-    padding-right: 48px;
-    margin-bottom: 38px;
+    padding-right:48px;
+    margin-bottom:38px;
   }
 
-  .timeline-image {
-    height: 180px;
-  }
-
+  .timeline-image,
   .image-fallback {
-    height: 180px;
+    height:180px;
   }
 
   .timeline-content {
-    padding: 20px;
+    padding:20px;
   }
 
   .timeline-content h3 {
-    font-size: 18px;
+    font-size:19px;
   }
 
   .about-box {
-    padding: 24px;
+    padding:24px;
   }
 
   .contact-details {
-    flex-direction: column;
+    flex-direction:column;
   }
 
   .contact-item {
-    justify-content: center;
+    justify-content:center;
   }
 
   html[dir="ltr"] .timeline-item {
-    padding-left: 48px;
+    padding-left:48px;
   }
 
   .model-aircraft-content {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .model-aircraft-image {
-    max-height: 280px;
-  }
-}
-
-@media(max-width:380px) {
-
-  nav ul {
-    gap: 8px 12px;
+    max-height:280px;
   }
 
-  .hero h1 {
-    font-size: 36px;
-  }
-
-  .btn {
-    padding: 10px 19px;
-  }
-
-  .contact-item strong {
-    font-size: 11px;
-  }
-}
-
-
-/* TYPOGRAPHY & ACCENT COLOR UPGRADE */
-:root {
-  --accent: #0f766e;
-  --accent-dark: #115e59;
-  --accent-soft: #e8f4f2;
-}
-
-.hero h1 {
-  font-size: clamp(44px, 5.4vw, 68px);
-  letter-spacing: -1.2px;
-}
-
-.hero h1 span {
-  color: var(--accent);
-}
-
-.section-heading h2 {
-  color: var(--accent-dark);
-  font-size: clamp(31px, 3.2vw, 38px);
-  line-height: 1.55;
-}
-
-.section-line {
-  width: 58px;
-  height: 4px;
-  background: var(--accent);
-}
-
-.card h3,
-.timeline-content h3 {
-  font-size: 21px;
-  line-height: 1.8;
-}
-
-.achievement-kicker,
-.project-kicker {
-  color: var(--accent-dark);
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.achievement-kicker::before,
-.project-kicker::before {
-  width: 28px;
-  height: 3px;
-  background: var(--accent);
-}
-
-.card:hover {
-  border-color: rgba(15, 118, 110, .35);
-}
-
-.card-link {
-  color: var(--accent-dark);
-}
-
-.btn-primary {
-  background: var(--accent-dark);
-}
-
-.btn-primary:hover {
-  background: var(--accent);
-}
-
-.btn-outline {
-  border-color: var(--accent);
-  color: var(--accent-dark);
-}
-
-.btn-outline:hover {
-  background: var(--accent-soft);
-}
-
-.project-card .project-status,
-.project-card .project-label[data-i18n="project1Status"] {
-  color: var(--accent-dark);
-  background: var(--accent-soft);
-  border-color: #c8e4df;
-}
-
-@media (max-width: 768px) {
-  .section-heading h2 {
-    font-size: 28px;
-  }
-
-  .card h3,
-  .timeline-content h3 {
-    font-size: 19px;
+  .card h3 {
+    font-size:19px;
   }
 
   .achievement-kicker,
   .project-kicker {
-    font-size: 12px;
+    font-size:12px;
+  }
+}
+
+@media(max-width:380px) {
+  nav ul {
+    gap:8px 12px;
+  }
+
+  .hero h1 {
+    font-size:36px;
+  }
+
+  .btn {
+    padding:10px 19px;
+  }
+
+  .contact-item strong {
+    font-size:11px;
   }
 }
 
@@ -1207,7 +1047,7 @@ html[dir="ltr"] .card-link {
 
     <div class="hero-photo">
       <img
-        src="profile.png"
+        src="./profile.png"
         alt="امیرمحمد مردانی، دانشجو معلم آموزش فیزیک"
         fetchpriority="high"
       >
@@ -1268,7 +1108,7 @@ html[dir="ltr"] .card-link {
 
           <img
             class="timeline-image"
-            src="mentazeri.jpg"
+            src="./mentazeri.jpg"
             alt="دانشکده فنی شهید منتظری مشهد"
             loading="lazy"
             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
@@ -1286,9 +1126,7 @@ html[dir="ltr"] .card-link {
               مرحله اول مسیر دانشگاهی
             </span>
 
-            <h3 data-i18n="university1Name">
-              دانشکده فنی شهید منتظری مشهد
-            </h3>
+            <h3 data-i18n="university1Name">دانشکده فنی شهید منتظری مشهد</h3>
 
             <p data-i18n="university1Description">
               آغاز مسیر دانشگاهی در رشته الکتروتکنیک
@@ -1311,7 +1149,7 @@ html[dir="ltr"] .card-link {
 
           <img
             class="timeline-image"
-            src="farhangian.jpg"
+            src="./farhangian.jpg"
             alt="پردیس شهید بهشتی دانشگاه فرهنگیان مشهد"
             loading="lazy"
             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
@@ -1392,12 +1230,14 @@ html[dir="ltr"] .card-link {
         <div class="achievement-kicker" data-i18n="achievement3Category">افتخار در سطح استانی</div>
 
         <div class="model-aircraft-content">
+
           <img
             class="model-aircraft-image"
-            src="model-aircraft.webp"
+            src="./pahpad.jpg"
             alt="هواپیمای مدل ساخته‌شده برای جشنواره علمی‌پژوهشی"
             data-i18n-alt="achievement3ImageAlt"
             loading="lazy"
+            onerror="this.style.display='none';"
           >
 
           <div class="model-aircraft-copy">
@@ -1408,6 +1248,7 @@ html[dir="ltr"] .card-link {
             </p>
             <span class="model-aircraft-caption" data-i18n="achievement3ImageCaption">تصویر هواپیمای مدل</span>
           </div>
+
         </div>
       </article>
 
@@ -1569,207 +1410,209 @@ const translations = {
 
 fa: {
 
-  navHome: "خانه",
-  navAbout: "درباره من",
-  navEducation: "تحصیلات",
-  navAchievements: "افتخارات",
-  navProjects: "پروژه‌ها",
-  navSkills: "مهارت‌ها",
-  navContact: "ارتباط",
+  navHome:"خانه",
+  navAbout:"درباره من",
+  navEducation:"تحصیلات",
+  navAchievements:"افتخارات",
+  navProjects:"پروژه‌ها",
+  navSkills:"مهارت‌ها",
+  navContact:"ارتباط",
 
-  heroTitle: "امیرمحمد <span>مردانی</span>",
-  heroDescription: "دانشجو معلم رشته آموزش فیزیک؛ علاقه‌مند به علم، آموزش، فناوری و نوآوری. اینجا روایت مسیر یادگیری، فعالیت‌ها و دستاوردهای من است.",
-  heroButton1: "آشنایی بیشتر",
-  heroButton2: "مشاهده افتخارات",
+  heroTitle:"امیرمحمد <span>مردانی</span>",
+  heroDescription:"دانشجو معلم رشته آموزش فیزیک؛ علاقه‌مند به علم، آموزش، فناوری و نوآوری. اینجا روایت مسیر یادگیری، فعالیت‌ها و دستاوردهای من است.",
+  heroButton1:"آشنایی بیشتر",
+  heroButton2:"مشاهده افتخارات",
 
-  aboutTitle: "درباره من",
-  aboutSubtitle: "نگاهی به مسیر و علایق من",
-  aboutText1: "من امیرمحمد مردانی هستم؛ دانشجو معلم رشته آموزش فیزیک. به یادگیری عمیق، آموزش مفهومی، فعالیت‌های علمی و تجربه فناوری‌های کاربردی علاقه دارم.",
-  aboutText2: "باور دارم دانش زمانی ارزشمندتر می‌شود که بتوان آن را به تجربه، خلاقیت و راه‌حل‌های عملی تبدیل کرد. هدفم توسعه توانایی‌های علمی و حرفه‌ای و حرکت در مسیر پژوهش و نوآوری است.",
+  aboutTitle:"درباره من",
+  aboutSubtitle:"نگاهی به مسیر و علایق من",
+  aboutText1:"من امیرمحمد مردانی هستم؛ دانشجو معلم رشته آموزش فیزیک. به یادگیری عمیق، آموزش مفهومی، فعالیت‌های علمی و تجربه فناوری‌های کاربردی علاقه دارم.",
+  aboutText2:"باور دارم دانش زمانی ارزشمندتر می‌شود که بتوان آن را به تجربه، خلاقیت و راه‌حل‌های عملی تبدیل کرد. هدفم توسعه توانایی‌های علمی و حرفه‌ای و حرکت در مسیر پژوهش و نوآوری است.",
 
-  educationTitle: "مسیر تحصیلی من",
-  educationSubtitle: "روایتی از تجربه‌های دانشگاهی و مسیر رشد علمی",
-  educationDate1: "مرحله اول مسیر دانشگاهی",
-  educationDate2: "مرحله دوم مسیر دانشگاهی · مسیر فعلی",
+  educationTitle:"مسیر تحصیلی من",
+  educationSubtitle:"روایتی از تجربه‌های دانشگاهی و مسیر رشد علمی",
+  educationDate1:"مرحله اول مسیر دانشگاهی",
+  educationDate2:"مرحله دوم مسیر دانشگاهی · مسیر فعلی",
 
-  university1Name: "دانشکده فنی شهید منتظری مشهد",
-  university1Description: "آغاز مسیر دانشگاهی در رشته الکتروتکنیک و کسب تجربه در حوزه برق، الکترونیک و مباحث فنی و مهندسی.",
+  university1Name:"دانشکده فنی شهید منتظری مشهد",
+  university1Description:"آغاز مسیر دانشگاهی در رشته الکتروتکنیک و کسب تجربه در حوزه برق، الکترونیک و مباحث فنی و مهندسی.",
 
-  university2Name: "دانشگاه فرهنگیان",
-  university2Campus: "پردیس شهید بهشتی مشهد",
-  university2Description: "ادامه مسیر علمی در پردیس شهید بهشتی مشهد در رشته آموزش فیزیک؛ با تمرکز بر یادگیری عمیق فیزیک، آموزش مفهومی و تربیت معلم.",
+  university2Name:"دانشگاه فرهنگیان",
+  university2Campus:"پردیس شهید بهشتی مشهد",
+  university2Description:"ادامه مسیر علمی در پردیس شهید بهشتی مشهد در رشته آموزش فیزیک؛ با تمرکز بر یادگیری عمیق فیزیک، آموزش مفهومی و تربیت معلم.",
 
-  imageFallback: "تصویر اختصاصی دانشگاه در این قسمت قرار می‌گیرد",
-  tagElectro: "الکتروتکنیک",
-  tagTechnical: "فعالیت فنی",
-  tagPhysicsEducation: "آموزش فیزیک",
+  imageFallback:"تصویر اختصاصی دانشگاه در این قسمت قرار می‌گیرد",
+  tagElectro:"الکتروتکنیک",
+  tagTechnical:"فعالیت فنی",
+  tagPhysicsEducation:"آموزش فیزیک",
 
-  achievementsTitle: "افتخارات و دستاوردها",
-  achievementsSubtitle: "گزیده‌ای از نتایج، تجربه‌ها و فعالیت‌های علمی و آموزشی",
-  achievement1Category: "موفقیت در آزمون‌های ورودی",
-  achievement2Category: "فعالیت علمی و پروژه گروهی",
-  achievement3Category: "افتخار در سطح استانی",
-  achievement3ImageAlt: "هواپیمای مدل ساخته‌شده برای جشنواره علمی‌پژوهشی",
-  achievement3ImageCaption: "تصویر هواپیمای مدل",
-  achievement4Category: "سوابق تحصیلی و دانشگاهی",
-  achievement5Category: "رشد علمی و توسعه فردی",
+  achievementsTitle:"افتخارات و دستاوردها",
+  achievementsSubtitle:"گزیده‌ای از نتایج، تجربه‌ها و فعالیت‌های علمی و آموزشی",
 
-  achievement1Title: "رتبه ۱۳۳ کنکور کاردانی",
-  achievement1Description: "کسب رتبه ۱۳۳ در آزمون سراسری پذیرش دوره کاردانی در رشته الکتروتکنیک.",
+  achievement1Category:"موفقیت در آزمون‌های ورودی",
+  achievement2Category:"فعالیت علمی و پروژه گروهی",
+  achievement3Category:"افتخار در سطح استانی",
+  achievement3ImageAlt:"هواپیمای مدل ساخته‌شده برای جشنواره علمی‌پژوهشی",
+  achievement3ImageCaption:"تصویر هواپیمای مدل",
+  achievement4Category:"سوابق تحصیلی و دانشگاهی",
+  achievement5Category:"رشد علمی و توسعه فردی",
 
-  achievement2Title: "پروژه موشک آبی",
-  achievement2Description: "فعالیت علمی گروه بچه‌های محله وحید که موفقیت آن در سطح کشور در گزارش رسانه شهرآرا بازتاب پیدا کرده است.",
-  achievement2Link: "مطالعه گزارش شهرآرا ←",
+  achievement1Title:"رتبه ۱۳۳ کنکور کاردانی",
+  achievement1Description:"کسب رتبه ۱۳۳ در آزمون سراسری پذیرش دوره کاردانی در رشته الکتروتکنیک.",
 
-  achievement3Title: "هواپیمای مدل (پهپاد)",
-  achievement3Description: "کسب رتبه اول استانی در گرایش پهپاد (هواپیمای مدل) در ششمین جشنواره علمی‌پژوهشی.",
+  achievement2Title:"پروژه موشک آبی",
+  achievement2Description:"فعالیت علمی گروه بچه‌های محله وحید که موفقیت آن در سطح کشور در گزارش رسانه شهرآرا بازتاب پیدا کرده است.",
+  achievement2Link:"مطالعه گزارش شهرآرا ←",
 
-  achievement4Title: "مسیر دانشگاهی و آموزشی",
-  achievement4Description: "تجربه تحصیل در دانشکده فنی شهید منتظری مشهد و ادامه مسیر علمی در دانشگاه فرهنگیان، پردیس شهید بهشتی مشهد.",
+  achievement3Title:"هواپیمای مدل (پهپاد)",
+  achievement3Description:"کسب رتبه اول استانی در گرایش پهپاد (هواپیمای مدل) در ششمین جشنواره علمی‌پژوهشی.",
 
-  achievement5Title: "فعالیت‌های علمی و آموزشی",
-  achievement5Description: "تلاش برای توسعه دانش، تجربه‌های آموزشی، یادگیری مستمر و مشارکت در فعالیت‌های علمی.",
+  achievement4Title:"مسیر دانشگاهی و آموزشی",
+  achievement4Description:"تجربه تحصیل در دانشکده فنی شهید منتظری مشهد و ادامه مسیر علمی در دانشگاه فرهنگیان، پردیس شهید بهشتی مشهد.",
 
-  projectsTitle: "پروژه‌ها و علایق پژوهشی",
-  projectsSubtitle: "ایده‌ها، زمینه‌های پژوهشی و مسیر توسعه پروژه‌ها",
-  project1Category: "فناوری و سامانه‌های هوشمند",
-  project1Status: "وضعیت: ایده و طراحی اولیه",
-  project2Category: "علوم پایه و کاربردهای مهندسی",
+  achievement5Title:"فعالیت‌های علمی و آموزشی",
+  achievement5Description:"تلاش برای توسعه دانش، تجربه‌های آموزشی، یادگیری مستمر و مشارکت در فعالیت‌های علمی.",
 
-  project1Title: "پایشگر تطبیقی موتور و پمپ",
-  project1Description: "ایده‌ای برای طراحی یک سامانه پایش تطبیقی با هدف بررسی وضعیت عملکرد موتور و پمپ. در این مرحله، تمرکز بر شناخت پارامترهای مؤثر، طراحی ساختار اولیه و بررسی امکان تحلیل داده‌ها برای شناسایی تغییرات و ناهنجاری‌های عملکردی.",
+  projectsTitle:"پروژه‌ها و علایق پژوهشی",
+  projectsSubtitle:"ایده‌ها، زمینه‌های پژوهشی و مسیر توسعه پروژه‌ها",
+  project1Category:"فناوری و سامانه‌های هوشمند",
+  project1Status:"وضعیت: ایده و طراحی اولیه",
+  project2Category:"علوم پایه و کاربردهای مهندسی",
 
-  project2Title: "فیزیک و فناوری",
-  project2Description: "علاقه‌مند به کاربرد اصول فیزیک در مسائل مهندسی، انرژی، تجهیزات هوشمند و فناوری‌های نوین.",
+  project1Title:"پایشگر تطبیقی موتور و پمپ",
+  project1Description:"ایده‌ای برای طراحی یک سامانه پایش تطبیقی با هدف بررسی وضعیت عملکرد موتور و پمپ. در این مرحله، تمرکز بر شناخت پارامترهای مؤثر، طراحی ساختار اولیه و بررسی امکان تحلیل داده‌ها برای شناسایی تغییرات و ناهنجاری‌های عملکردی.",
 
-  skillsTitle: "مهارت‌ها و حوزه‌های علاقه",
-  skillsSubtitle: "زمینه‌های یادگیری و توسعه فردی",
+  project2Title:"فیزیک و فناوری",
+  project2Description:"علاقه‌مند به کاربرد اصول فیزیک در مسائل مهندسی، انرژی، تجهیزات هوشمند و فناوری‌های نوین.",
 
-  skill1: "فیزیک",
-  skill2: "آموزش و تدریس",
-  skill3: "پژوهش علمی",
-  skill4: "برنامه‌نویسی Python",
-  skill5: "فناوری و نوآوری",
-  skill6: "پروژه‌های کاربردی",
-  skill7: "الکترونیک",
-  skill8: "یادگیری مستمر",
+  skillsTitle:"مهارت‌ها و حوزه‌های علاقه",
+  skillsSubtitle:"زمینه‌های یادگیری و توسعه فردی",
 
-  contactTitle: "ارتباط و همکاری",
-  contactSubtitle: "آماده آشنایی با ایده‌ها و تجربه‌های تازه",
+  skill1:"فیزیک",
+  skill2:"آموزش و تدریس",
+  skill3:"پژوهش علمی",
+  skill4:"برنامه‌نویسی Python",
+  skill5:"فناوری و نوآوری",
+  skill6:"پروژه‌های کاربردی",
+  skill7:"الکترونیک",
+  skill8:"یادگیری مستمر",
 
-  contactDescription: "این وب‌سایت برای معرفی مسیر علمی و حرفه‌ای و ثبت فعالیت‌ها و دستاوردهای من ایجاد شده است. از ارتباط با علاقه‌مندان به علم، آموزش، فناوری و پروژه‌های نوآورانه استقبال می‌کنم. برای ارتباط و همکاری می‌توانید از راه‌های زیر با من در تماس باشید.",
+  contactTitle:"ارتباط و همکاری",
+  contactSubtitle:"آماده آشنایی با ایده‌ها و تجربه‌های تازه",
 
-  phoneLabel: "شماره تماس",
-  emailLabel: "پست الکترونیکی",
+  contactDescription:"این وب‌سایت برای معرفی مسیر علمی و حرفه‌ای و ثبت فعالیت‌ها و دستاوردهای من ایجاد شده است. از ارتباط با علاقه‌مندان به علم، آموزش، فناوری و پروژه‌های نوآورانه استقبال می‌کنم. برای ارتباط و همکاری می‌توانید از راه‌های زیر با من در تماس باشید.",
 
-  footerCopyright: "© 2026 تمامی حقوق این وب‌سایت متعلق به امیرمحمد مردانی است.",
-  footerCredit: "طراحی و توسعه وب‌سایت شخصی AM",
+  phoneLabel:"شماره تماس",
+  emailLabel:"پست الکترونیکی",
 
-  pageTitle: "امیرمحمد مردانی | وب‌سایت شخصی",
-  pageDescription: "وب‌سایت شخصی امیرمحمد مردانی، دانشجو معلم آموزش فیزیک؛ معرفی مسیر علمی، تحصیلات، افتخارات و پروژه‌ها."
+  footerCopyright:"© 2026 تمامی حقوق این وب‌سایت متعلق به امیرمحمد مردانی است.",
+  footerCredit:"طراحی و توسعه وب‌سایت شخصی AM",
+
+  pageTitle:"امیرمحمد مردانی | وب‌سایت شخصی",
+  pageDescription:"وب‌سایت شخصی امیرمحمد مردانی، دانشجو معلم آموزش فیزیک؛ معرفی مسیر علمی، تحصیلات، افتخارات و پروژه‌ها."
 
 },
 
 en: {
 
-  navHome: "Home",
-  navAbout: "About Me",
-  navEducation: "Education",
-  navAchievements: "Achievements",
-  navProjects: "Projects",
-  navSkills: "Skills",
-  navContact: "Contact",
+  navHome:"Home",
+  navAbout:"About Me",
+  navEducation:"Education",
+  navAchievements:"Achievements",
+  navProjects:"Projects",
+  navSkills:"Skills",
+  navContact:"Contact",
 
-  heroTitle: "Amirmohammad <span>Mardani</span>",
-  heroDescription: "Physics Education student teacher, passionate about science, education, technology and innovation. This website presents my learning journey, activities and achievements.",
-  heroButton1: "Learn More",
-  heroButton2: "View Achievements",
+  heroTitle:"Amirmohammad <span>Mardani</span>",
+  heroDescription:"Physics Education student teacher, passionate about science, education, technology and innovation. This website presents my learning journey, activities and achievements.",
+  heroButton1:"Learn More",
+  heroButton2:"View Achievements",
 
-  aboutTitle: "About Me",
-  aboutSubtitle: "A look at my journey and interests",
-  aboutText1: "My name is Amirmohammad Mardani, and I am a student teacher majoring in Physics Education. I am interested in deep learning, conceptual teaching, scientific activities and practical technologies.",
-  aboutText2: "I believe knowledge becomes more valuable when it can be transformed into experience, creativity and practical solutions. My goal is to develop my academic and professional abilities and pursue research and innovation.",
+  aboutTitle:"About Me",
+  aboutSubtitle:"A look at my journey and interests",
+  aboutText1:"My name is Amirmohammad Mardani, and I am a student teacher majoring in Physics Education. I am interested in deep learning, conceptual teaching, scientific activities and practical technologies.",
+  aboutText2:"I believe knowledge becomes more valuable when it can be transformed into experience, creativity and practical solutions. My goal is to develop my academic and professional abilities and pursue research and innovation.",
 
-  educationTitle: "My Educational Journey",
-  educationSubtitle: "A story of academic experiences and scientific growth",
-  educationDate1: "First Stage of My Academic Journey",
-  educationDate2: "Second Stage of My Academic Journey · Current",
+  educationTitle:"My Educational Journey",
+  educationSubtitle:"A story of academic experiences and scientific growth",
+  educationDate1:"First Stage of My Academic Journey",
+  educationDate2:"Second Stage of My Academic Journey · Current",
 
-  university1Name: "Shahid Montazeri Technical College, Mashhad",
-  university1Description: "Beginning my academic journey in Electrotechnics and gaining experience in electrical engineering, electronics and technical subjects.",
+  university1Name:"Shahid Montazeri Technical College, Mashhad",
+  university1Description:"Beginning my academic journey in Electrotechnics and gaining experience in electrical engineering, electronics and technical subjects.",
 
-  university2Name: "Farhangian University",
-  university2Campus: "Shahid Beheshti Campus, Mashhad",
-  university2Description: "Continuing my academic journey at Shahid Beheshti Campus, majoring in Physics Education, with a focus on deep physics learning, conceptual teaching and teacher education.",
+  university2Name:"Farhangian University",
+  university2Campus:"Shahid Beheshti Campus, Mashhad",
+  university2Description:"Continuing my academic journey at Shahid Beheshti Campus, majoring in Physics Education, with a focus on deep physics learning, conceptual teaching and teacher education.",
 
-  imageFallback: "The university image will appear here",
-  tagElectro: "Electrotechnics",
-  tagTechnical: "Technical Activities",
-  tagPhysicsEducation: "Physics Education",
+  imageFallback:"The university image will appear here",
+  tagElectro:"Electrotechnics",
+  tagTechnical:"Technical Activities",
+  tagPhysicsEducation:"Physics Education",
 
-  achievementsTitle: "Achievements",
-  achievementsSubtitle: "Selected results, experiences and contributions in science and education",
-  achievement1Category: "Entrance Examination Achievement",
-  achievement2Category: "Collaborative Scientific Project",
-  achievement3Category: "Provincial-Level Achievement",
-  achievement3ImageAlt: "Model aircraft built for the Scientific and Research Festival",
-  achievement3ImageCaption: "Model aircraft photo",
-  achievement4Category: "Academic Background",
-  achievement5Category: "Scientific Growth and Development",
+  achievementsTitle:"Achievements",
+  achievementsSubtitle:"Selected results, experiences and contributions in science and education",
 
-  achievement1Title: "Rank 133 in the Associate Degree Entrance Exam",
-  achievement1Description: "Achieved rank 133 in the national associate degree entrance examination in Electrotechnics.",
+  achievement1Category:"Entrance Examination Achievement",
+  achievement2Category:"Collaborative Scientific Project",
+  achievement3Category:"Provincial-Level Achievement",
+  achievement3ImageAlt:"Model aircraft built for the Scientific and Research Festival",
+  achievement3ImageCaption:"Model aircraft photo",
+  achievement4Category:"Academic Background",
+  achievement5Category:"Scientific Growth and Development",
 
-  achievement2Title: "Water Rocket Project",
-  achievement2Description: "A scientific project by the Children of Vahid Neighborhood group, whose national-level success was featured in a Shahrara media report.",
-  achievement2Link: "Read the Shahrara Report →",
+  achievement1Title:"Rank 133 in the Associate Degree Entrance Exam",
+  achievement1Description:"Achieved rank 133 in the national associate degree entrance examination in Electrotechnics.",
 
-  achievement3Title: "Model Aircraft (UAV)",
-  achievement3Description: "Achieved first place at the provincial level in the UAV (model aircraft) category of the 6th Scientific and Research Festival.",
+  achievement2Title:"Water Rocket Project",
+  achievement2Description:"A scientific project by the Children of Vahid Neighborhood group, whose national-level success was featured in a Shahrara media report.",
+  achievement2Link:"Read the Shahrara Report →",
 
-  achievement4Title: "Academic and Educational Journey",
-  achievement4Description: "Studied at Shahid Montazeri Technical College in Mashhad and continued my academic journey at Farhangian University, Shahid Beheshti Campus.",
+  achievement3Title:"Model Aircraft (UAV)",
+  achievement3Description:"Achieved first place at the provincial level in the UAV (model aircraft) category of the 6th Scientific and Research Festival.",
 
-  achievement5Title: "Scientific and Educational Activities",
-  achievement5Description: "Committed to expanding knowledge, gaining educational experience, continuous learning and participating in scientific activities.",
+  achievement4Title:"Academic and Educational Journey",
+  achievement4Description:"Studied at Shahid Montazeri Technical College in Mashhad and continued my academic journey at Farhangian University, Shahid Beheshti Campus.",
 
-  projectsTitle: "Projects and Research Interests",
-  projectsSubtitle: "Ideas, research interests and project development",
-  project1Category: "Technology and Intelligent Systems",
-  project1Status: "Status: Concept and Initial Design",
-  project2Category: "Basic Sciences and Engineering Applications",
+  achievement5Title:"Scientific and Educational Activities",
+  achievement5Description:"Committed to expanding knowledge, gaining educational experience, continuous learning and participating in scientific activities.",
 
-  project1Title: "Adaptive Motor and Pump Monitoring System",
-  project1Description: "An early-stage concept for an adaptive monitoring system designed to assess motor and pump performance. Current work focuses on identifying relevant parameters, outlining the initial system architecture and exploring data analysis methods for detecting operational changes and anomalies.",
+  projectsTitle:"Projects and Research Interests",
+  projectsSubtitle:"Ideas, research interests and project development",
+  project1Category:"Technology and Intelligent Systems",
+  project1Status:"Status: Concept and Initial Design",
+  project2Category:"Basic Sciences and Engineering Applications",
 
-  project2Title: "Physics and Technology",
-  project2Description: "Interested in applying the principles of physics to engineering challenges, energy, smart equipment and emerging technologies.",
+  project1Title:"Adaptive Motor and Pump Monitoring System",
+  project1Description:"An early-stage concept for an adaptive monitoring system designed to assess motor and pump performance. Current work focuses on identifying relevant parameters, outlining the initial system architecture and exploring data analysis methods for detecting operational changes and anomalies.",
 
-  skillsTitle: "Skills and Interests",
-  skillsSubtitle: "Areas of learning and personal development",
+  project2Title:"Physics and Technology",
+  project2Description:"Interested in applying the principles of physics to engineering challenges, energy, smart equipment and emerging technologies.",
 
-  skill1: "Physics",
-  skill2: "Education and Teaching",
-  skill3: "Scientific Research",
-  skill4: "Python Programming",
-  skill5: "Technology and Innovation",
-  skill6: "Practical Projects",
-  skill7: "Electronics",
-  skill8: "Continuous Learning",
+  skillsTitle:"Skills and Interests",
+  skillsSubtitle:"Areas of learning and personal development",
 
-  contactTitle: "Contact and Collaboration",
-  contactSubtitle: "Open to new ideas and experiences",
+  skill1:"Physics",
+  skill2:"Education and Teaching",
+  skill3:"Scientific Research",
+  skill4:"Python Programming",
+  skill5:"Technology and Innovation",
+  skill6:"Practical Projects",
+  skill7:"Electronics",
+  skill8:"Continuous Learning",
 
-  contactDescription: "This website was created to introduce my academic and professional journey and document my activities and achievements. I welcome communication with people interested in science, education, technology and innovative projects. You can contact me through the following channels.",
+  contactTitle:"Contact and Collaboration",
+  contactSubtitle:"Open to new ideas and experiences",
 
-  phoneLabel: "Phone Number",
-  emailLabel: "Email Address",
+  contactDescription:"This website was created to introduce my academic and professional journey and document my activities and achievements. I welcome communication with people interested in science, education, technology and innovative projects. You can contact me through the following channels.",
 
-  footerCopyright: "© 2026 All rights reserved to Amirmohammad Mardani.",
-  footerCredit: "Designed and developed by AM",
+  phoneLabel:"Phone Number",
+  emailLabel:"Email Address",
 
-  pageTitle: "Amirmohammad Mardani | Personal Website",
-  pageDescription: "The personal website of Amirmohammad Mardani, a Physics Education student teacher. Discover his academic journey, achievements and projects."
+  footerCopyright:"© 2026 All rights reserved to Amirmohammad Mardani.",
+  footerCredit:"Designed and developed by AM",
+
+  pageTitle:"Amirmohammad Mardani | Personal Website",
+  pageDescription:"The personal website of Amirmohammad Mardani, a Physics Education student teacher. Discover his academic journey, achievements and projects."
 
 }
 
@@ -1779,64 +1622,62 @@ en: {
 
 function changeLanguage(language) {
 
-  const selected = translations[language];
+  const selected=translations[language];
 
-  if (!selected) return;
+  if(!selected) return;
 
-  document.documentElement.lang = language;
-  document.documentElement.dir = language === "fa" ? "rtl" : "ltr";
+  document.documentElement.lang=language;
+  document.documentElement.dir=language==="fa"?"rtl":"ltr";
 
-  document.title = selected.pageTitle;
+  document.title=selected.pageTitle;
 
   document.querySelector('meta[name="description"]')
-    .setAttribute("content", selected.pageDescription);
+    .setAttribute("content",selected.pageDescription);
 
   document.querySelector('meta[property="og:title"]')
-    .setAttribute("content", selected.pageTitle);
+    .setAttribute("content",selected.pageTitle);
 
   document.querySelector('meta[property="og:description"]')
-    .setAttribute("content", selected.pageDescription);
+    .setAttribute("content",selected.pageDescription);
 
-  document.querySelectorAll("[data-i18n]").forEach(element => {
+  document.querySelectorAll("[data-i18n]").forEach(element=>{
 
-    const key = element.getAttribute("data-i18n");
+    const key=element.getAttribute("data-i18n");
 
-    if (selected[key] !== undefined) {
-      element.innerHTML = selected[key];
+    if(selected[key]!==undefined) {
+      element.innerHTML=selected[key];
     }
 
   });
 
   document.getElementById("faButton")
-    .classList.toggle("active", language === "fa");
+    .classList.toggle("active",language==="fa");
 
   document.getElementById("enButton")
-    .classList.toggle("active", language === "en");
+    .classList.toggle("active",language==="en");
 
-  document.querySelectorAll(".timeline-image").forEach(image => {
+  document.querySelectorAll(".timeline-image").forEach(image=>{
 
-    const key = image.alt.includes("منتظری") ||
-                image.alt.includes("Montazeri")
+    const key=image.alt.includes("منتظری") ||
+               image.alt.includes("Montazeri")
       ? "university1Name"
       : "university2Name";
 
-    image.alt = selected[key];
+    image.alt=selected[key];
 
   });
 
-  document.querySelectorAll("[data-i18n-alt]").forEach(element => {
+  document.querySelectorAll("[data-i18n-alt]").forEach(element=>{
 
-    const key = element.getAttribute("data-i18n-alt");
+    const key=element.getAttribute("data-i18n-alt");
 
-    if (selected[key] !== undefined) {
-      element.setAttribute("alt", selected[key]);
+    if(selected[key]!==undefined) {
+      element.setAttribute("alt",selected[key]);
     }
 
   });
 
-  /* Refresh reveal visibility after language change */
-
-  document.querySelectorAll(".reveal").forEach(element => {
+  document.querySelectorAll(".reveal").forEach(element=>{
     element.classList.add("visible");
   });
 
@@ -1844,32 +1685,32 @@ function changeLanguage(language) {
 
 /* SCROLL REVEAL */
 
-const revealElements = document.querySelectorAll(".reveal");
+const revealElements=document.querySelectorAll(".reveal");
 
-if ("IntersectionObserver" in window) {
+if("IntersectionObserver" in window) {
 
-  const observer = new IntersectionObserver((entries) => {
+  const observer=new IntersectionObserver((entries)=>{
 
-    entries.forEach(entry => {
+    entries.forEach(entry=>{
 
-      if (entry.isIntersecting) {
+      if(entry.isIntersecting) {
         entry.target.classList.add("visible");
         observer.unobserve(entry.target);
       }
 
     });
 
-  }, {
-    threshold: 0.12
+  },{
+    threshold:0.12
   });
 
-  revealElements.forEach(element => {
+  revealElements.forEach(element=>{
     observer.observe(element);
   });
 
 } else {
 
-  revealElements.forEach(element => {
+  revealElements.forEach(element=>{
     element.classList.add("visible");
   });
 
