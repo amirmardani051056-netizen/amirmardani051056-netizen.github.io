@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -645,6 +646,47 @@ html[dir="ltr"] .project-kicker {
   border-radius: 0 15px 15px 0;
 }
 
+/* MODEL AIRCRAFT ACHIEVEMENT IMAGE */
+
+.model-aircraft-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.model-aircraft-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.13 / 1;
+  max-height: 260px;
+  object-fit: contain;
+  background: #171717;
+  border: 1px solid #dedede;
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.model-aircraft-copy h3 {
+  margin: 0 0 10px;
+}
+
+.model-aircraft-copy p {
+  margin: 0;
+}
+
+.model-aircraft-caption {
+  display: block;
+  margin-top: 8px;
+  color: #888;
+  font-size: 10px;
+}
+
+html[dir="ltr"] .model-aircraft-content {
+  direction: ltr;
+}
+
 /* PROJECTS */
 
 .project-card {
@@ -968,6 +1010,14 @@ html[dir="ltr"] .card-link {
 
   html[dir="ltr"] .timeline-item {
     padding-left: 48px;
+  }
+
+  .model-aircraft-content {
+    grid-template-columns: 1fr;
+  }
+
+  .model-aircraft-image {
+    max-height: 280px;
   }
 }
 
@@ -1338,13 +1388,28 @@ html[dir="ltr"] .card-link {
         </a>
       </article>
 
-      <article class="card achievement-card reveal">
+      <article class="card achievement-card model-aircraft-card reveal">
         <div class="achievement-kicker" data-i18n="achievement3Category">افتخار در سطح استانی</div>
-        <h3 data-i18n="achievement3Title">هواپیمای مدل (پهپاد)</h3>
-        <p data-i18n="achievement3Description">
-          کسب رتبه اول استانی در گرایش پهپاد
-          (هواپیمای مدل) در ششمین جشنواره علمی‌پژوهشی.
-        </p>      </article>
+
+        <div class="model-aircraft-content">
+          <img
+            class="model-aircraft-image"
+            src="model-aircraft.webp"
+            alt="هواپیمای مدل ساخته‌شده برای جشنواره علمی‌پژوهشی"
+            data-i18n-alt="achievement3ImageAlt"
+            loading="lazy"
+          >
+
+          <div class="model-aircraft-copy">
+            <h3 data-i18n="achievement3Title">هواپیمای مدل (پهپاد)</h3>
+            <p data-i18n="achievement3Description">
+              کسب رتبه اول استانی در گرایش پهپاد
+              (هواپیمای مدل) در ششمین جشنواره علمی‌پژوهشی.
+            </p>
+            <span class="model-aircraft-caption" data-i18n="achievement3ImageCaption">تصویر هواپیمای مدل</span>
+          </div>
+        </div>
+      </article>
 
       <article class="card achievement-card reveal">
         <div class="achievement-kicker" data-i18n="achievement4Category">سوابق تحصیلی و دانشگاهی</div>
@@ -1544,6 +1609,8 @@ fa: {
   achievement1Category: "موفقیت در آزمون‌های ورودی",
   achievement2Category: "فعالیت علمی و پروژه گروهی",
   achievement3Category: "افتخار در سطح استانی",
+  achievement3ImageAlt: "هواپیمای مدل ساخته‌شده برای جشنواره علمی‌پژوهشی",
+  achievement3ImageCaption: "تصویر هواپیمای مدل",
   achievement4Category: "سوابق تحصیلی و دانشگاهی",
   achievement5Category: "رشد علمی و توسعه فردی",
 
@@ -1645,6 +1712,8 @@ en: {
   achievement1Category: "Entrance Examination Achievement",
   achievement2Category: "Collaborative Scientific Project",
   achievement3Category: "Provincial-Level Achievement",
+  achievement3ImageAlt: "Model aircraft built for the Scientific and Research Festival",
+  achievement3ImageCaption: "Model aircraft photo",
   achievement4Category: "Academic Background",
   achievement5Category: "Scientific Growth and Development",
 
@@ -1752,6 +1821,16 @@ function changeLanguage(language) {
       : "university2Name";
 
     image.alt = selected[key];
+
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach(element => {
+
+    const key = element.getAttribute("data-i18n-alt");
+
+    if (selected[key] !== undefined) {
+      element.setAttribute("alt", selected[key]);
+    }
 
   });
 
